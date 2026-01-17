@@ -1,0 +1,88 @@
+body{
+    margin: 0;
+    width: 100%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: linear-gradient(90deg, #870BF4, #DDBBFC);
+
+}
+
+h1{
+    text-align: center;
+}
+
+.formulario{
+    text-align: center;
+    margin-top: 80px;
+    border-radius: 40px;
+    width: auto;
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: bold;
+}
+
+.formulario input[type="text"]{
+    text-align: center;
+    box-shadow: 0 0 12px blueviolet;
+    outline: none;
+    border:none;
+    border-radius: 30px;
+    padding: 5px;
+}
+
+.formulario button{
+    padding: 6px;
+    margin-left: 15px;
+    outline: none;
+    border: none;
+    box-shadow: 0 0 12px blueviolet;
+    border-radius: 30px;
+    width: 120px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease; 
+}
+
+.formulario button:hover{
+    background-color: blueviolet;
+    color: white;
+    transform: scale(1.24);
+}
+
+/* Lista de tareas */
+.container {
+    background-color: white;
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 20px;
+
+}
+
+/* Mejorar el checkbox */
+.container li{
+    padding: 10px;
+    font-size: 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.container li input
+
+.container h2{
+    text-align: center;
+    margin-top: 30px;
+
+}
+
+#lista{
+    list-style: none;
+    padding: 0;
+}
+
+#lista li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9f9f9;   
+}
+
+
