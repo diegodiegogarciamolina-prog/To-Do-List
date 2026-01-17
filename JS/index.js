@@ -29,7 +29,11 @@ boton.addEventListener("click", (e) =>{
     tareas.forEach((tarea) =>{
         // Creamos un elemento li 
         const li = document.createElement('li');
-        li.innerText = `${tarea.Titulo} - ${tarea.fecha}`;
+        
+        // Crear un span para el texto de la tarea
+        const textoTarea = document.createElement('span');
+        textoTarea.innerText = `${tarea.Titulo} - ${tarea.fecha}`;
+        li.appendChild(textoTarea);
 
         //Crear el boton de completado
         let boton = document.createElement('input');
@@ -42,13 +46,13 @@ boton.addEventListener("click", (e) =>{
 
             if(tarea.completado){
                 alert('Tarea Completada');
-                //Agregamos estilo
-                li.style.textDecoration = "line-through";
-                li.style.color = "gray";
+                //Agregamos estilo solo al texto
+                textoTarea.style.textDecoration = "line-through";
+                textoTarea.style.color = "gray";
             }else{
                 alert('Tarea Marcada como Incompleta')
-                li.style.textDecoration = "none";
-                li.style.color ="black";
+                textoTarea.style.textDecoration = "none";
+                textoTarea.style.color ="black";
             }
         })
 
@@ -71,6 +75,8 @@ boton.addEventListener("click", (e) =>{
         btnEliminar.style.border = "none";
         btnEliminar.style.padding = "5px 10px";
         btnEliminar.style.cursor = "pointer";
+        btnEliminar.style.gap = "30px";
+        btnEliminar.style.textDecoration =  "none"
 
         //Creamos el boton de modificar
         let btnModificar = document.createElement('button');
@@ -80,12 +86,12 @@ boton.addEventListener("click", (e) =>{
 
             if(nuevoTitulo.trim() !== ""){
                 tarea.Titulo = nuevoTitulo;
-                li.innerText = `${tarea.Titulo} - ${tarea.fecha}`;
+                textoTarea.innerText = `${tarea.Titulo} - ${tarea.fecha}`;
 
                 li.appendChild(boton)
                 li.appendChild(btnEliminar);
                 li.appendChild(btnModificar)
-                
+
                 alert('Tarea Modificada');
             }
         })
@@ -96,7 +102,8 @@ boton.addEventListener("click", (e) =>{
         btnModificar.style.border = "none";
         btnModificar.style.padding = "5px 10px";
         btnModificar.style.cursor = "pointer";
-        btnEliminar.style.gap = "30px";
+        btnModificar.style.textDecoration =  "none"
+       
 
 
 
